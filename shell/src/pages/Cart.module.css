@@ -1,0 +1,19 @@
+.cart {
+  padding: 2rem;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #1a1a1a;
+}
+
+.placeholder {
+  background-color: #f5f5f5;
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  padding: 4rem 2rem;
+  text-align: center;
+  color: #666;
+  font-size: 1.2rem;
+}
