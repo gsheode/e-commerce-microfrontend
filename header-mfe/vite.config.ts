@@ -18,6 +18,6 @@ export default defineConfig({
     target: 'esnext',
   },
   server: {
-    port: 5001,
+    port: 5002,
   },
 })
